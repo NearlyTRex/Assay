@@ -6,16 +6,10 @@
 
 # Imports
 import os
-import sys
 import textwrap
 
 # Third party
 import pytest
-
-# Make the package importable without an install step
-REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-if REPO_ROOT not in sys.path:
-    sys.path.insert(0, REPO_ROOT)
 
 # Local imports
 from promptc import config as config_module

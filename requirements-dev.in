@@ -1,0 +1,9 @@
+# What CI installs to run the tests. Regenerate requirements-dev.txt after editing:
+#   pip-compile --generate-hashes --allow-unsafe --strip-extras -o requirements-dev.txt requirements-dev.in
+pyyaml>=6.0
+pytest>=8
+# Fails a pull request whose changed lines no test runs
+pytest-testrex>=0.1.16
+jsonschema>=4.0
+# Builds the editable install
+setuptools>=61

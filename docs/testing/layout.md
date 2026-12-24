@@ -5,7 +5,7 @@
 `tests/` mirrors `promptc/` one file per module. A module has exactly one
 test file, at the matching path.
 
-```
+```text
 promptc/split.py                 ->  tests/test_split.py
 promptc/rules/structural.py      ->  tests/rules/test_structural.py
 promptc/evalharness/corpus.py    ->  tests/evalharness/test_corpus.py
@@ -72,7 +72,7 @@ that is *mostly* integration usually has pure tests worth keeping fast.
 
 ## Current shape
 
-```
+```text
 tests/
   __init__.py
   conftest.py                    shared fixtures

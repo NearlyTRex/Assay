@@ -54,7 +54,7 @@ read side by side.
 
 ## Package structure
 
-```
+```text
 promptc/
   cli.py              argparse surface; no logic beyond dispatch
   config.py           promptc.yaml -- the entire domain boundary

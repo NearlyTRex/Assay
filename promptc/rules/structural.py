@@ -96,7 +96,6 @@ def check_requires(index, fragments):
 ###########################################################
 # PC005 / PC013 -- output contracts
 ###########################################################
-from .base import CATALOGUE  # noqa: E402  (kept local to avoid a cycle at import time)
 from ..fragment import CONTRACT_REQUIRED_KINDS  # noqa: E402
 
 def check_contracts(config, fragments):

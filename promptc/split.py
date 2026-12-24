@@ -18,9 +18,6 @@ import dataclasses
 import os
 import re
 
-# Local imports
-from . import fragment as fragment_module
-
 HEADING_PATTERN = re.compile(r"^(?P<hashes>#{1,6})[ \t]+(?P<title>.+?)[ \t]*$", re.M)
 
 # "### 20. Unchecked return value" -> legacy section number 20

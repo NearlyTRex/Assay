@@ -43,7 +43,7 @@ It never rewrites prose, invents `triggers`, or fills in `provides`. Those
 are editorial calls for the authoring model, gated by `check`. Anything it
 could not resolve is reported rather than guessed at:
 
-```
+```text
 2 unresolved section reference(s) — these become PC001 errors until rewritten:
   error-handling-overview: §77
 ```
@@ -56,7 +56,7 @@ starts making editorial calls it becomes another thing you have to verify.
 A freshly split library reports a lot, and most of it is the work the split
 deliberately left for you:
 
-```
+```text
 1 error, 70 warnings
   PC010    64      (nothing routes to these yet — no task exists)
   PC001     1      (a genuine "list below" prose reference)
@@ -71,7 +71,7 @@ nothing is reachable. Writing the task and mapping detector names onto
 
 ## The shape of a library
 
-```
+```text
 promptlib/
   glossary.md            kind: glossary   -- terms of art
   core-rules.md          kind: rule       -- constraints every task shares

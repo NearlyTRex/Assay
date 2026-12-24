@@ -5,7 +5,6 @@
 # from a rule that always fires.
 
 # Third party
-import pytest
 
 # Local imports
 from promptc.diagnostics import Severity
