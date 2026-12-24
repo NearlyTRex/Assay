@@ -18,11 +18,11 @@ dependencies = [
 #   textstat             sentence complexity (PC103)
 #   jsonschema           JSON Schema output contracts
 [project.optional-dependencies]
-tokenizers = ["tiktoken>=0.5", "tokenizers>=0.15"]
-prose = ["textstat>=0.7"]
+tokenizers = ["tiktoken>=0.14.0", "tokenizers>=0.23.3"]
+prose = ["textstat>=0.7.13"]
 schema = ["jsonschema>=4.0"]
 dev = ["pytest>=8", "pytest-testrex>=0.1.16"]
-all = ["tiktoken>=0.5", "tokenizers>=0.15", "textstat>=0.7", "jsonschema>=4.0", "pytest>=7.0"]
+all = ["tiktoken>=0.14.0", "tokenizers>=0.23.3", "textstat>=0.7.13", "jsonschema>=4.0", "pytest>=7.0"]
 
 [project.scripts]
 promptc = "promptc.cli:main"
