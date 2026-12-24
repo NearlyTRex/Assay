@@ -19,7 +19,7 @@ from .. import fragment as fragment_module
 from .. import index as index_module
 from .. import tokens as tokens_module
 from ..diagnostics import Diagnostic, Report, Severity
-from . import base, heuristic, structural
+from . import heuristic, structural
 
 ###########################################################
 # Tokenizer resolution

@@ -107,7 +107,7 @@ non-positive result is rejected at parse time, because it would make every
 prompt "exceed" the budget and the diagnostic would blame the prompt for a
 configuration fault:
 
-```
+```text
 profile `tiny` leaves no room for a prompt — context 1,000 minus reserve 0
 minus output_reserve 2,048 is -1,048.
 ```

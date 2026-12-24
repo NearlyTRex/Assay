@@ -13,7 +13,6 @@ a recipe, and nothing in between exercises judgement.
 import dataclasses
 
 # Local imports
-from . import diagnostics
 from .diagnostics import Diagnostic, Severity
 
 ###########################################################

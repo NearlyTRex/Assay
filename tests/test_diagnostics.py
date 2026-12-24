@@ -4,7 +4,6 @@
 import json
 
 # Third party
-import pytest
 
 # Local imports
 from promptc import diagnostics

@@ -41,7 +41,7 @@ promptc build fix-source --profile local-7b --explain
 `--explain` prints the token cost of each fragment instead of the prompt,
 worst first. This is how you find what to cut when PC004 fires:
 
-```
+```text
   recipe    error-handling        4,940 tok   22.7%
   rule      core-fidelity        3,102 tok   14.2%
   glossary  type-system          1,880 tok    8.6%

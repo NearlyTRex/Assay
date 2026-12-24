@@ -50,7 +50,7 @@ cost signal rather than a constant.
 
 Pass rate per routed recipe, worst first:
 
-```
+```text
   per-trigger scorecard (worst first)
     unbounded_copy       ###...............   18.2%  (2/11)
     unchecked_return     #########.........   47.1%  (8/17)
@@ -80,7 +80,7 @@ contract problem, not a knowledge problem.
 
 ### Portability index
 
-```
+```text
   portability index (vs reference)
     local-7b          0.641   (57.0% / 88.9%)
 ```
@@ -111,7 +111,7 @@ One eval run yields one data point per routed recipe, so this works from
 the first run. Each heuristic feature is correlated against measured
 per-recipe pass rate:
 
-```
+```text
 feature                r        p       n    verdict
 
 hedge_density        -0.712   0.032    9    predictive

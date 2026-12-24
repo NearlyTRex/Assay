@@ -42,7 +42,7 @@ Scalar values are accepted where a list is expected —
 Fragments are emitted in kind bands, with dependency order preserved inside
 each band:
 
-```
+```text
 glossary -> rule -> workflow -> recipe -> example -> task
 ```
 

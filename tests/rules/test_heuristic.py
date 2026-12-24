@@ -6,7 +6,6 @@
 # `promptc calibrate`, never for a unit test.
 
 # Local imports
-from promptc import tokens
 from promptc.rules import heuristic, run_check
 
 ###########################################################

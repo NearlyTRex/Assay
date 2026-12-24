@@ -5,7 +5,6 @@
 # against a deterministic stand-in. See docs/testing.md.
 
 # Imports
-import os
 import sys
 
 # Third party
@@ -111,12 +110,16 @@ def test_command_backend_honours_the_timeout():
 ###########################################################
 # HTTP backends fail cleanly when nothing is listening
 ###########################################################
+# Nothing leaves this machine: the port is one nothing listens on
+@pytest.mark.allow_network
 def test_llamacpp_unreachable_returns_an_error_not_an_exception():
     backend = runner.LlamaCppBackend("http://127.0.0.1:1")
     generation = backend.generate("prompt", runner.Sampling(), timeout = 2)
     assert not generation.ok
     assert "llamacpp" in generation.error
 
+# Nothing leaves this machine: the port is one nothing listens on
+@pytest.mark.allow_network
 def test_openai_unreachable_returns_an_error_not_an_exception():
     backend = runner.OpenAIBackend("http://127.0.0.1:1", "model-x")
     generation = backend.generate("prompt", runner.Sampling(), timeout = 2)

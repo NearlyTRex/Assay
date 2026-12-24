@@ -6,7 +6,6 @@
 # not a test. See docs/testing.md.
 
 # Imports
-import json
 import os
 import sys
 

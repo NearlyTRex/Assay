@@ -40,7 +40,7 @@ Where the remedy is long or conditional, the hint points at
 State the measurement and the threshold, so the reader can judge the
 finding without re-running anything:
 
-```
+```text
 Hedge density 7.2/1k tok, threshold 4.0 (31 hits in 4,300 tok).
 Most frequent: 'generally', 'prefer', 'reasonable', 'where appropriate'.
 ```
@@ -50,7 +50,7 @@ to tell whether the rule is miscalibrated.
 
 For a budget overrun, the breakdown matters more than the total:
 
-```
+```text
 Assembled prompt is 34,201 tok; budget is 21,768. Over by 12,433.
 Largest fragments: `gdb-debugging` 4,940, `core-rules` 3,102, `type-system` 1,880.
 ```
